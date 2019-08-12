@@ -1,5 +1,2 @@
-* Welcome to the pad16 wiki!
-
-** A few items [/]
-- [ ] first item
-- [ ] other item
+* This
+------
